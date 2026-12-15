@@ -1,0 +1,54 @@
+name: Bug report
+description: Report a problem in Bangla Recipe App
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. Please don't paste your Firebase keys or service files.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Recipe list & category filter
+        - Recipe detail page
+        - Images (cached_network_image)
+        - Cooking timer / reminders
+        - Firestore data
+        - Build / run / dependencies
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. flutter pub get && flutter run
+        2. Open the category ...
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Flutter 3.x / Android 14 / iOS 17 / web
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      render: shell
